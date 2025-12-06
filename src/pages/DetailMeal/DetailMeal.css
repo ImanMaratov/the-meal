@@ -1,0 +1,36 @@
+.left img {
+    width: 350px;
+}
+.right img {
+    width: 200px;
+}
+.center {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.right {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+.flags {
+    display: flex;
+    align-items: center;
+}
+img.left, img.right {
+    width: 120px;
+}
+img.flag {
+    width: 80px;
+}
+.detail-meal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 100px;
+    gap: 50px;
+}
+.end p {
+    text-align: center;
+}

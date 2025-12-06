@@ -1,0 +1,13 @@
+.cardeki img {
+	width: 300px;
+}
+.cardtwo {
+	width: 320px;
+	height: 400px;
+	text-align: center;
+	border-radius: 15px;
+	transition: 0.3s ease;
+}
+.cardeki:hover {
+	transform: translateY(-1.7px);
+}

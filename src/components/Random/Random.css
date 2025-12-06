@@ -1,0 +1,13 @@
+.random img {
+	width: 300px;
+}
+.random {
+	width: 320px;
+	height: 400px;
+	text-align: center;
+	border-radius: 15px;
+	transition: 0.3s ease;
+}
+.random:hover {
+	transform: translateY(-1.7px);
+}

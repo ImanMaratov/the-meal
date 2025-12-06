@@ -1,0 +1,6 @@
+h1{
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(3, 1fr);
+}

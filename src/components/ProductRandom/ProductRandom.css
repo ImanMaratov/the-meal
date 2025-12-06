@@ -1,0 +1,9 @@
+.random-meals h1 {
+	text-align: center;
+}
+.product-random {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 17px;
+}

@@ -1,0 +1,49 @@
+.country-container{
+    display: flex;flex-wrap: wrap;gap: 10px;justify-content: center;
+}
+.country-container img{
+    width: 64px;
+    transition: transform 0.2s;
+
+}
+.country-container img:hover{
+   width: 64px;
+   transform: scale(1.4);
+}
+.country-section{
+    text-align: center;
+    margin-bottom: 40px;
+}
+.country-section h1{
+    margin: 20px 0;
+}
+.browse-name{
+    margin-top: 30px;
+}
+.browse-name h2{
+    margin-bottom: 15px;
+    color: #fff;
+}
+.letter-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    font-size: 22px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.letter{
+    display: inline-flex;
+    align-items: center;
+    color: #ff7a18;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+.letter:hover{
+    color: #ffa94d;
+}
+.divider{
+    margin: 0 4px;
+}

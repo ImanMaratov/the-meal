@@ -1,0 +1,31 @@
+.letter-page {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.letter-page h1 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.letter-page h1 span {
+  text-transform: lowercase;
+  color: #ff7a18;
+}
+
+.status {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.status.error {
+  color: #ff6b6b;
+}
+
+.letter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+

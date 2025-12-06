@@ -1,0 +1,9 @@
+.latest-meals h1 {
+	text-align: center;
+}
+.product-list {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 17px;
+}

@@ -1,0 +1,66 @@
+.section1 {
+	height: 400px;
+	text-align: center;
+}
+.images {
+	position: relative;
+}
+
+.birinchi {
+	position: absolute;
+	left: 0px;
+}
+
+.ekinchi {
+	position: absolute;
+	left: 1200px;
+}
+.textte h1 {
+	font-size: 40px;
+}
+.textte p {
+	font-size: 16px;
+}
+.textte p a {
+	text-decoration: none;
+	color: rgb(255, 106, 0);
+}
+.btn-free {
+	width: 110px;
+	height: 40px;
+	font-size: 16px;
+	background-color: green;
+	border-radius: 7px;
+	border: none;
+}
+.btn-Prem {
+	width: 110px;
+	font-size: 16px;
+	height: 40px;
+	border: none;
+	background-color: rgb(255, 196, 0);
+	border-radius: 7px;
+	margin-left: 20px;
+}
+hr {
+	margin-top: 60px;
+}
+.textte-input {
+	margin-top: 24px;
+	border: none;
+	outline: none;
+	width: 280px;
+	height: 40px;
+	background-color: aliceblue;
+	color: black;
+	font-size: 15px;
+	padding-left: 12px;
+	border-radius: 11px;
+}
+.textte-total {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	color: white;
+	margin-left: 480px;
+}
